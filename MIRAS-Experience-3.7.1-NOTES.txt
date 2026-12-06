@@ -1,0 +1,10 @@
+MIRAS Experience 3.7.1
+
+Correctif de création de compte :
+- Le formulaire Mon compte demande désormais un mot de passe et sa confirmation.
+- Le compte n'est créé que si les deux valeurs correspondent et contiennent au moins 8 caractères.
+- L'utilisateur doit toujours confirmer son adresse email avant sa première connexion.
+
+La connexion Google nécessite un Client ID et un Client Secret configurés dans
+WooCommerce > MIRAS Google, ainsi que l'URI de retour affichée sur cette page
+dans la configuration OAuth Google.
